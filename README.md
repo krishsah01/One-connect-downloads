@@ -8,7 +8,7 @@ The first beta is being prepared. No download is published yet. When available, 
 
 ## Mac requirements
 
-- Apple Silicon (M1 or newer), macOS 12 or later.
+- Apple Silicon (M1 or newer), macOS 13.5 or later.
 - Intel Macs are not included in this beta.
 - This beta uses ad-hoc signing and is not notarized by Apple. macOS may block first launch. After attempting to open the app, use **System Settings → Privacy & Security → Open Anyway** if you choose to trust the download. See [Apple’s instructions](https://support.apple.com/en-us/102445).
 - Updates for this beta are manual downloads. No automatic-update feed is published here.
