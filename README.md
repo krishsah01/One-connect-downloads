@@ -4,7 +4,11 @@ Official beta downloads for One Connect, a Mac app for running AI coding agents 
 
 ## Beta availability
 
-The first beta is being prepared. No download is published yet. When available, installers will appear under [Releases](https://github.com/krishsah01/One-connect-downloads/releases).
+**[Download One Connect for Mac — Apple Silicon beta](https://github.com/krishsah01/One-connect-downloads/releases/download/beta-0.1.0-macos-20261201/One-Connect-0.1.0-beta-macOS-arm64.dmg)**
+
+[Release notes and checksums](https://github.com/krishsah01/One-connect-downloads/releases/tag/beta-0.1.0-macos-20261201) · Version 0.1.0 beta · 60.6 MB
+
+This beta is published and available without signing in to GitHub.
 
 ## Mac requirements
 
