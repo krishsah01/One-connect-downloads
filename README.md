@@ -12,4 +12,6 @@ We’ll post a new download here after we verify the corrected installer, the co
 
 This repository contains installers, checksums, and license notices. Development remains in a private repository. The distributed app includes runtime scripts and third-party components that recipients can inspect; a private development repository does not conceal the contents of the app.
 
-One Connect is distributed under the Apache License 2.0; see [LICENSE](LICENSE), [NOTICE](NOTICE), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+One Connect is free to download and closed source: copyright 2026 Krish Sah, all rights reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE). It includes open-source components under their own licences, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The December 1 beta was released under the Apache License 2.0. Copies received under those terms keep them, and that release keeps its attached license files.
